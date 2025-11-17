@@ -46,10 +46,9 @@ ids_log_analyzer/
 
 ### Packages requis
 
-Installe ces packages via PyCharm ou le terminal :
+Installe via PyCharm ou le terminal :
 
 ```bash
 pip install colorama
-pip install pandas
-pip install pyotp
-pip install cryptography
+
+
