@@ -1,0 +1,12 @@
+{
+  "bruteforce": {
+    "failed_logins_threshold": 10,
+    "window_seconds": 60
+  },
+  "scan": {
+    "unique_endpoints_threshold": 15
+  },
+  "ddos": {
+    "max_rate_threshold": 120
+  }
+}
